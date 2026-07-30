@@ -8,3 +8,4 @@ llm = ChatGoogleGenerativeAI(
 response = llm.invoke("What is Docker?")
 
 print(response.content)
+
